@@ -18,8 +18,8 @@
             "request": "launch",
             "name": "Run-Debug-Linux",
             "config": "A500",
-            "program": "${workspaceFolder}\\build\\showcase",
-            "kickstart": "~/amiga/kick13.rom",
+            "program": "${workspaceFolder}/build/showcase",
+            "kickstart": "/home/mirek/amiga/kick13.rom",
             "preLaunchTask": "CMake: Build game"
         }
 
